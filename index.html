@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="dashboard">
+        <h1 id="Title">Welcome to the Dashboard</h1>
+        <p>This is a sample dashboard page.</p>
+    </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>16 Compact Icon Buttons (56px & 96px)</title>
+    
+<script src="https://cdn.tailwindcss.com"></script>
+    
+<script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for slightly more complex button behavior */
+        .btn-custom {
+            /* Smooth transitions for all properties */
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .btn-custom:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+        .btn-custom:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans min-h-screen p-6 md:p-10">
+
+    <header class="text-center mb-10">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-gray-800">Compact Icon Buttons (Mixed Sizes)</h1>
+        <p class="text-lg text-gray-500 mt-2">Square buttons are now 96px; circular buttons remain 56px.</p>
+    </header>
+     <div class="dashboard">
+        <h1 id="Title">Welcome to the Dashboard</h1>
+        <p>This is a sample dashboard page.</p>
+    </div>
+
+    
+    <div class="flex flex-wrap gap-6 justify-center max-w-7xl mx-auto p-6 bg-white rounded-xl shadow-2xl border border-gray-200">
+
+        <!-- 1. Download (SQUARE 96px) -->
+        <button class="btn-custom bg-blue-500 hover:bg-blue-600 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Download">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        </button>
+
+        <!-- 2. Check (SQUARE 96px) -->
+        <button class="btn-custom bg-green-500 hover:bg-green-600 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Check">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><polyline points="20 6 9 17 4 12"/></svg>
+        </button>
+
+        <!-- 3. Warning (SQUARE 96px) -->
+        <button class="btn-custom bg-yellow-400 hover:bg-yellow-500 text-gray-900 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Warning">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </button>
+
+        <!-- 4. Favorite (SQUARE 96px) -->
+        <button class="btn-custom bg-purple-500 hover:bg-purple-600 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Favorite">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </button>
+
+        <!-- 5. External Service (SQUARE 96px) -->
+        <button class="btn-custom bg-white hover:bg-gray-100 border border-gray-300 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="External Service">
+            <img src="https://placehold.co/40x40/4A90E2/ffffff?text=L" alt="Logo" class="w-16 h-16 rounded-full">
+        </button>
+
+        <!-- 6. Settings (CIRCULAR 56px) -->
+        <button class="btn-custom bg-pink-500 hover:bg-pink-600 text-white w-14 h-14 p-3 flex items-center justify-center rounded-full" title="Settings">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.39a2 2 0 0 0 .73 2.73l.15.08a2 2 0 0 1 1 1.73v.52a2 2 0 0 1-1 1.73l-.15.08a2 2 0 0 0-.73 2.73l.22.39a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 1 1.73v.18a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.73v-.52a2 2 0 0 1 1-1.73l.15-.08a2 2 0 0 0 .73-2.73l-.22-.39a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+
+        <!-- 7. Delete (SQUARE 96px) -->
+        <button class="btn-custom bg-red-600 hover:bg-red-700 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Delete">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+        </button>
+        
+        <!-- 8. Notifications (SQUARE 96px) -->
+        <button class="btn-custom bg-teal-500 hover:bg-teal-600 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg relative" title="Notifications (3)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span class="absolute top-1 right-1 w-5 h-5 bg-red-500 rounded-full border-2 border-white"></span>
+        </button>
+
+        <!-- 9. Details (SQUARE 96px) -->
+        <button class="btn-custom bg-white hover:bg-gray-100 text-gray-800 border-2 border-gray-400 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Details">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-gray-600"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        </button>
+
+        <!-- 10. Play (CIRCULAR 56px) -->
+        <button class="btn-custom bg-red-500 hover:bg-red-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-md" title="Play">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="w-7 h-7"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </button>
+
+        <!-- 11. Locked (SQUARE 96px - Disabled) -->
+        <button disabled class="bg-gray-200 text-gray-400 w-24 h-24 p-3 flex items-center justify-center rounded-lg cursor-not-allowed" title="Locked">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        </button>
+
+        <!-- 12. Calendar (SQUARE 96px) -->
+        <button class="btn-custom bg-white hover:bg-gray-100 text-gray-800 border-b-4 border-yellow-500 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Calendar">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-yellow-500"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </button>
+
+        <!-- 13. User (SQUARE 96px) -->
+        <button class="btn-custom bg-white hover:bg-gray-100 text-blue-500 border-l-4 border-blue-500 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="User">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+
+        <!-- 14. Dark Mode (SQUARE 96px) -->
+        <button class="btn-custom bg-gray-800 hover:bg-gray-700 text-gray-100 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Dark Mode">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
+        </button>
+        
+        <!-- 15. Support (SQUARE 96px) -->
+        <button class="btn-custom bg-red-100 hover:bg-red-200 text-red-500 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Support">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="w-14 h-14"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        </button>
+
+        <!-- 16. Trends (SQUARE 96px) -->
+        <button class="btn-custom bg-blue-700 hover:bg-blue-800 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Trends">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></svg>
+        </button>
+        
+        <!-- 17. Share on X (SQUARE 96px) -->
+        <button class="btn-custom bg-black hover:bg-gray-800 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Share on X">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.3 4 8 4-1-.8-1.5-2-1.5-3.5 0-2 .6-4 3-4 1.5 0 2.5.7 3.5 1.7.5-.1 1-.3 1.5-.5z"/></svg>
+        </button>
+
+        <!-- 18. Quote (SQUARE 96px) -->
+        <button class="btn-custom bg-orange-500 hover:bg-orange-600 text-white w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Quote">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12"><path d="M17 19H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12l4 4v10a2 2 0 0 1-2 2z"/><path d="M7 17v-7"/><path d="M13 17v-3"/></svg>
+        </button>
+
+        <!-- 19. Sustainability (SQUARE 96px - Emoji) -->
+        <button class="btn-custom bg-lime-100 hover:bg-lime-200 text-lime-800 w-24 h-24 p-3 flex items-center justify-center rounded-lg" title="Sustainability">
+            <span class="text-6xl">🌱</span>
+        </button>
+
+    </div>
+
+    <footer class="text-center mt-12 text-gray-500 text-sm">
+        <p>Built with HTML and Tailwind CSS for full responsiveness.</p>
+    </footer>
+
+</body>
+</html>
